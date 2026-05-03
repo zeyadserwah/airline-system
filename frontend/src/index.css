@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+/*Cloud float animation */
+@keyframes floatCloud {
+  0%   { transform: translateX(-320px); }
+  100% { transform: translateX(110vw);  }
+}
+
+/* Navbar */
+nav.bg-white {
+  background-color: rgba(255, 255, 255, 0.75) !important;
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+}
+
+/* All white cards and surfaces */
+.bg-white {
+  background-color: rgba(255, 255, 255, 0.82) !important;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+}
+
+/* Slate-50 surfaces */
+.bg-slate-50 {
+  background-color: rgba(248, 250, 252, 0.75) !important;
+}
+
+/* Slate-100 surfaces */
+.bg-slate-100 {
+  background-color: rgba(241, 245, 249, 0.70) !important;
+}
+
